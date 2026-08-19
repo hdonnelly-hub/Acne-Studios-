@@ -1,0 +1,16 @@
+{
+  "name": "command-queue-reliability-prototype",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Prototype for reliable command processing at shift handoff: lifecycle instrumentation, idempotency, status visibility, and a reproducible concurrency load test.",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test",
+    "loadtest": "node loadtest/shiftHandoff.js",
+    "server": "node src/server.js"
+  },
+  "license": "UNLICENSED"
+}
